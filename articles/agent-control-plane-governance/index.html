@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Next AI infrastructure: agent governance, not chatbots. Who will operate them? | GopiChand Yaragani</title><meta name="description" content="As teams run dozens of AI agents, the missing layer is a control plane for ownership, access, cost, policy, and observability."><link rel="canonical" href="https://gopichand-yaragani.github.io/work_profile/articles/agent-control-plane-governance/"><link rel="icon" type="image/svg+xml" href="/work_profile/favicon.svg"><link rel="alternate" type="application/rss+xml" title="GopiChand Yaragani blog" href="/work_profile/rss.xml"><meta property="og:type" content="article"><meta property="og:title" content="Next AI infrastructure: agent governance, not chatbots. Who will operate them? | GopiChand Yaragani"><meta property="og:description" content="As teams run dozens of AI agents, the missing layer is a control plane for ownership, access, cost, policy, and observability."><meta property="og:url" content="https://gopichand-yaragani.github.io/work_profile/articles/agent-control-plane-governance/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"GopiChand Yaragani","jobTitle":"Senior Technical Writer","url":"https://gopichand-yaragani.github.io/","email":"mailto:gopichand.yaragani7@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/gopichand-yaragani"]}</script><script>(function(){const cfg = {"api":"","staticOnly":true,"openDefault":true,"statusUrl":"/work_profile/status.json","github":{"repo":"gopichand-yaragani/work_profile_source","branch":"gopichand-yaragani"}};
+window.__SITE__ = cfg;})();</script><script>
+      (function () {
+        try {
+          document.documentElement.classList.add('js');
+          var t = localStorage.getItem('theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/work_profile/_astro/about.RtHj3oZi.css">
+<style>.related[data-astro-cid-xmiqtmid]{margin-top:32px;max-width:740px}.related-type[data-astro-cid-xmiqtmid]{display:inline-block;min-width:64px;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted);margin-right:6px}
+</style></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container nav-top"> <a class="brand" href="/work_profile/" aria-label="GopiChand Yaragani, home"> <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"> <defs> <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#4f46e5"></stop><stop offset="0.6" stop-color="#7c3aed"></stop><stop offset="1" stop-color="#db2777"></stop> </linearGradient> </defs> <rect width="40" height="40" rx="10" fill="url(#bm)"></rect> <text x="20" y="26" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial" font-size="16" font-weight="800" fill="#fff">GY</text> </svg> <span class="brand-text"><strong>GopiChand Yaragani</strong><small>Senior Technical Writer</small></span> </a> <div class="nav-tools"> <div class="search" id="site-search" role="search" data-index="/work_profile/search-index.json"> <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg> <input id="search-input" type="search" placeholder="Search the site" aria-label="Search the site" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"> <kbd class="search-kbd" aria-hidden="true">Ctrl K</kbd> <div id="search-results" class="search-results" role="listbox" hidden></div> </div> <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme"> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> </button> </div> </div> <div class="nav-bottom"> <div class="container nav-bottom-inner"> <nav aria-label="Primary" class="nav-primary"> <ul class="nav-links"> <li><a href="/work_profile/about">About</a></li><li><a href="/work_profile/expertise">Expertise</a></li><li><a href="/work_profile/experience">Experience</a></li><li><a href="/work_profile/projects">Projects</a></li><li><a href="/work_profile/solved">Issues solved</a></li><li><a href="/work_profile/prompts">Prompts</a></li><li><a href="/work_profile/articles" aria-current="page">Articles</a></li><li><a href="/work_profile/blog">Blogs</a></li><li><a href="/work_profile/resume">Resume</a></li><li><a href="/work_profile/contact">Contact</a></li> </ul> </nav> <div class="status-toggle" id="status-toggle" data-open="true"> <span class="status-toggle-label" id="owner-state">Open to work</span> <button id="owner-switch" class="switch" type="button" role="switch" aria-checked="true" aria-label="Open to work status (owner only, asks for a passcode)" title="Owner only: select to change your job-search status"> <span class="knob"></span> </button> <button id="owner-logout" class="owner-lock" type="button" hidden aria-label="Sign out of owner mode" title="Sign out of owner mode"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg> </button> </div> </div> </div> </header> <script type="module">document.getElementById("theme-toggle")?.addEventListener("click",()=>{const e=document.documentElement,t=(e.getAttribute("data-theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark"?"light":"dark";e.setAttribute("data-theme",t);try{localStorage.setItem("theme",t)}catch{}});const f=document.getElementById("site-search"),r=document.getElementById("search-input"),u=document.getElementById("search-results"),k=f.querySelector(".search-kbd");let m=null,p=null,o=-1,l=[];/Mac|iPhone|iPad/.test(navigator.userAgent)&&(k.textContent="⌘ K");function v(){return p||(p=fetch(f.dataset.index??"/search-index.json").then(e=>e.json()).then(e=>{m=e}).catch(()=>{m=[]})),p}const d=e=>e.replace(/[&<>"']/g,s=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[s]);function w(e,s){const t=e.title.toLowerCase(),a=e.text.toLowerCase();let i=0;for(const c of s){let n=0;if(t===c?n+=12:t.startsWith(c)?n+=8:t.includes(c)&&(n+=6),e.type.toLowerCase().includes(c)&&(n+=2),a.includes(c)&&(n+=2+Math.min(3,(a.split(c).length-1)*.5)),n===0)return 0;i+=n}return i}function L(e,s){const t=e.text.toLowerCase(),a=s.map(n=>t.indexOf(n)).filter(n=>n>=0).sort((n,h)=>n-h)[0]??0,i=Math.max(0,a-30),c=(i>0?"…":"")+e.text.slice(i,i+110)+(e.text.length>i+110?"…":"");return s.reduce((n,h)=>n.replace(new RegExp(`(${h.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")})`,"ig"),"<mark>$1</mark>"),d(c))}function g(){u.hidden=!0,r.setAttribute("aria-expanded","false"),o=-1}function E(){const e=r.value.trim().toLowerCase();if(!e||!m)return g();const s=e.split(/\s+/).filter(Boolean);l=m.map(t=>({i:t,s:w(t,s)})).filter(t=>t.s>0).sort((t,a)=>a.s-t.s).slice(0,8).map(t=>t.i),o=l.length?0:-1,u.innerHTML=l.length?l.map((t,a)=>`<a class="sr-item${a===o?" active":""}" role="option" id="sr-${a}" href="${d(t.url)}"><span class="sr-type">${d(t.type)}</span><span class="sr-body"><strong>${d(t.title)}</strong><small>${L(t,s)}</small></span></a>`).join(""):`<p class="sr-empty">No results for “${d(r.value.trim())}”.</p>`,u.hidden=!1,r.setAttribute("aria-expanded","true")}function y(e){l.length&&(o=(e+l.length)%l.length,u.querySelectorAll(".sr-item").forEach((s,t)=>s.classList.toggle("active",t===o)),u.querySelector(".sr-item.active")?.scrollIntoView({block:"nearest"}))}r.addEventListener("focus",()=>{v().then(E),f.classList.add("focused")});r.addEventListener("blur",()=>f.classList.remove("focused"));r.addEventListener("input",()=>{v().then(E)});r.addEventListener("keydown",e=>{e.key==="ArrowDown"?(e.preventDefault(),y(o+1)):e.key==="ArrowUp"?(e.preventDefault(),y(o-1)):e.key==="Enter"&&l[o]?(e.preventDefault(),location.href=l[o].url):e.key==="Escape"&&(g(),r.blur())});document.addEventListener("click",e=>{f.contains(e.target)||g()});document.addEventListener("keydown",e=>{const s=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName??"");((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!s)&&(e.preventDefault(),r.focus(),r.select())});</script> <main id="main">  <article class="section"> <div class="container"> <p><a href="/work_profile/articles">&larr; All articles</a></p> <p class="eyebrow">LinkedIn article</p> <h1>Next AI infrastructure: agent governance, not chatbots. Who will operate them?</h1> <p class="meta"> <time datetime="2026-05-16T00:00:00.000Z">May 16, 2026</time> · 16 min read ·
+<a href="/work_profile/articles/category/ai-agents">AI agents and governance</a> </p> <div><span class="tag">AI agents</span><span class="tag">AgentOps</span><span class="tag">Governance</span><span class="tag">MCP</span></div> <div class="prose" style="margin-top: 24px;"><p>Six months ago, many engineering teams were experimenting with one or two coding agents. Today, some of those teams are running 15, 20, or more.</p>
+<p>The mix is expanding:</p>
+<ul>
+<li>Coding agents</li>
+<li>QA agents</li>
+<li>Release agents</li>
+<li>Infrastructure agents</li>
+<li>Documentation agents</li>
+<li>Security review agents</li>
+<li>Repository maintenance agents</li>
+<li>CI/CD agents</li>
+</ul>
+<p>Different teams often create each agent. Each one has its own prompts, tools, credentials, permissions, model choices, memory, runtime behavior, and access boundaries.</p>
+<p>In many companies, nobody can answer basic questions:</p>
+<ul>
+<li>Who owns this agent?</li>
+<li>What can it access?</li>
+<li>How much does it cost?</li>
+<li>Which model does it use?</li>
+<li>Which repositories can it modify?</li>
+<li>Which MCP servers does it call?</li>
+<li>Which agent changed that Terraform file?</li>
+<li>How many agents are running right now?</li>
+</ul>
+<p>This is where the next enterprise platform category starts to form. It isn’t another agent builder, chatbot platform, or prompt management tool. The missing layer is the control plane for the agent workforce.</p>
+<h2 id="a-few-agents-are-exciting-hundreds-become-infrastructure">A few agents are exciting; hundreds become infrastructure</h2>
+<p>At small scale, agent management feels informal. At large scale, it becomes an operational problem. The shift usually looks like this:</p>
+<ul>
+<li><strong>1 agent:</strong> Governance is personal discipline. You watch it work and read its logs.</li>
+<li><strong>5 agents:</strong> A Slack channel and a few conventions are usually enough.</li>
+<li><strong>50 agents:</strong> Visibility breaks across engineering, product, QA, infrastructure, and security.</li>
+<li><strong>250 or more agents:</strong> Agents become a new class of production workload, often without inventory, ownership, cost control, permission boundaries, or incident response.</li>
+</ul>
+<p>That final stage is where agent sprawl begins. Three data points make it concrete:</p>
+<ul>
+<li>Microsoft Agent 365 cites an IDC projection of 1.3 billion agents by 2028.</li>
+<li>Gartner predicts that 40 percent of enterprise applications will include task-specific AI agents by the end of 2026, up from less than 5 percent in 2025.</li>
+<li>OutSystems reports that 94 percent of organizations are concerned that AI sprawl is increasing complexity, technical debt, and security risk.</li>
+</ul>
+<p>The infrastructure for building agents is moving faster than the operating model for running them. That gap is the opportunity.</p>
+<h2 id="a-chatbot-gives-an-answer-an-agent-takes-action">A chatbot gives an answer; an agent takes action</h2>
+<p>For the last two years, much of the AI conversation has focused on better answers: better summaries, retrieval, code suggestions, writing, and analysis. But the technology has moved beyond answering. Modern agents can:</p>
+<ul>
+<li>Call tools and APIs</li>
+<li>Read and edit files</li>
+<li>Modify repositories</li>
+<li>Invoke MCP servers</li>
+<li>Generate multistep plans</li>
+<li>Open pull requests</li>
+<li>Trigger workflows</li>
+<li>Run tests</li>
+<li>Interact with cloud systems</li>
+<li>Execute tasks that previously required humans</li>
+</ul>
+<p>The ecosystem reflects this shift:</p>
+<ul>
+<li>Claude Code introduces primitives such as <code>CLAUDE.md</code>, skills, subagents, hooks, MCP, and plugins.</li>
+<li>The OpenAI Agents SDK manages turns, tools, guardrails, handoffs, sessions, and resumable execution.</li>
+<li>LangGraph focuses on long-running, stateful agent orchestration.</li>
+<li>CrewAI ships agents, crews, flows, guardrails, memory, and observability.</li>
+</ul>
+<p>This isn’t prompt engineering anymore. It’s software execution, and software execution always creates an operations problem.</p>
+<h2 id="agents-dont-fail-the-way-servers-fail">Agents don’t fail the way servers fail</h2>
+<p>A server usually fails in familiar ways: resource exhaustion, a bad deploy, a latency spike, a network failure, a crash loop, disk pressure, or a dependency failure. The remediation playbook is well understood: restart the service, roll back the deploy, scale the cluster, clear the queue, or patch the dependency.</p>
+<p>Agents fail differently. An agent can be technically running while still doing the wrong thing. It might be:</p>
+<ul>
+<li>Stuck in a planning loop</li>
+<li>Using an expensive model for a low-value task</li>
+<li>Calling the wrong tool</li>
+<li>Repeatedly editing the same file</li>
+<li>Producing confident but incorrect output</li>
+<li>Following poisoned context</li>
+<li>Using stale memory</li>
+<li>Chaining tool calls in a way that escalates privilege</li>
+<li>Completing the task but producing no business value</li>
+</ul>
+<p>For agents, “Is the process up?” isn’t a sufficient health check. Better questions are:</p>
+<ul>
+<li>Is the reasoning sound?</li>
+<li>Is the task progressing?</li>
+<li>Is the context still valid?</li>
+<li>Is the budget reasonable?</li>
+<li>Is the policy holding?</li>
+<li>Is the output useful?</li>
+<li>Is the agent safe to continue?</li>
+</ul>
+<p>Instead of restarting the process, a company might need to retry with a safer policy, switch to a cheaper or stronger model, rebuild the context, prune the memory, disable a tool, reassign the task, quarantine the agent, roll back repository changes, or escalate to a human reviewer.</p>
+<p>This is site reliability engineering (SRE) thinking applied to a new kind of workload. The workload isn’t only compute. It’s reasoning, tool use, memory, context, policy, cost, and action.</p>
+<h2 id="the-best-analogy-is-employee-onboarding">The best analogy is employee onboarding</h2>
+<p>When a human joins a company, you don’t hand them a laptop and walk away. You define their role, manager, department, budget, tools and access, permissions, training, performance expectations, reporting structure, and offboarding process.</p>
+<p>Compare that with how many companies create AI agents today. A developer writes a prompt, connects a few tools, gives the agent access to a repository, maybe adds a GitHub token, maybe gives it cloud credentials, and ships it. That isn’t onboarding. That’s hoping.</p>
+<p>A proper agent onboarding process defines:</p>
+<ul>
+<li>Agent name and identity</li>
+<li>Department</li>
+<li>Business owner and technical owner</li>
+<li>Role and responsibility</li>
+<li>Scope of work</li>
+<li>Allowed and denied tools</li>
+<li>Repository, MCP server, and cloud API access</li>
+<li>Secrets, memory, budget, and approval policy</li>
+<li>Reporting channel</li>
+<li>Evaluation and retirement criteria</li>
+</ul>
+<p>For examples of predefined role prompts for engineering and product roles, see the <a href="https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/technical-writer.md">technical writer subagent</a> and the <a href="https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/product-manager.md">product manager subagent</a>.</p>
+<p>This is the difference between a demo agent and an operational agent:</p>
+<ul>
+<li><strong>Demo agent:</strong> has a prompt.</li>
+<li><strong>Operational agent:</strong> has identity, budget, permissions, OpenTelemetry, policy, reporting, and lifecycle state.</li>
+</ul>
+<h2 id="the-agent-control-plane">The agent control plane</h2>
+<p>An agent control plane is the operational layer that lets a company manage agents as first-class infrastructure. It doesn’t replace agent frameworks, and it doesn’t force every team to use the same runtime. It sits above the fragmented agent ecosystem and gives the company one way to answer:</p>
+<ul>
+<li>Which agents exist?</li>
+<li>Who owns them?</li>
+<li>What can they access?</li>
+<li>What are they doing?</li>
+<li>What have they changed?</li>
+<li>What do they cost?</li>
+<li>Which ones are risky?</li>
+<li>Which ones are useful?</li>
+<li>Which ones should be stopped?</li>
+</ul>
+<h2 id="the-four-planes-of-agent-operations">The four planes of agent operations</h2>
+<p>A credible agent control plane splits into four layers.</p>
+<ol>
+<li><strong>Control plane.</strong> Manages the agent workforce itself: registry, identity, lifecycle management, budgets, policies, ownership, and reporting. This is where the organization defines what an agent is, who owns it, what it can access, how much it can spend, and when to retire it.</li>
+<li><strong>Data plane.</strong> Where agents do their work: Claude Code, CrewAI, LangGraph, the OpenAI Agents SDK, AutoGen, Dify, MCP servers, GitHub, local repositories, CI/CD systems, and cloud APIs. The control plane should be runtime agnostic, because companies will run many frameworks.</li>
+<li><strong>Governance plane.</strong> Manages risk through audit logs, compliance rules, approval flows, risk scoring, and deterministic policy enforcement. Policy must be deterministic where the blast radius is high.</li>
+<li><strong>Observability plane.</strong> Shows what agents are doing and whether they’re working: traces, metrics, logs, evaluations, dashboards, cost data, quality scores, stuck-loop detection, tool-call visibility, and repository diff tracking. For examples, see the <a href="https://voltagent.dev/observability-docs/">VoltAgent observability documentation</a> and its <a href="https://voltagent.dev/observability-docs/llm-usage-and-costs/">guide to LLM usage and costs</a>.</li>
+</ol>
+<p>Traditional observability tells you whether a service is alive. Agent observability must tell you whether an autonomous system is making useful, safe, cost-effective progress.</p>
+<h2 id="what-an-agent-control-plane-should-do">What an agent control plane should do</h2>
+<h3 id="1-agent-registry">1. Agent registry</h3>
+<p>The registry is the system of record for the agent workforce. Each agent has a complete operational profile:</p>
+<ul>
+<li>Agent ID and name</li>
+<li>Department and cost center</li>
+<li>Business owner and technical owner</li>
+<li>Runtime and model provider</li>
+<li>Lifecycle status and risk tier</li>
+<li>Repository access</li>
+<li>Allowed and denied tools</li>
+<li>MCP server access</li>
+<li>Memory and secrets policy</li>
+<li>Monthly, task-level, and run-level budgets</li>
+<li>Human approval requirements</li>
+<li>Reporting channel and cadence</li>
+</ul>
+<p>Here’s an example manifest:</p>
+<pre class="astro-code astro-code-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="yaml"><code><span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">agent_id</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">eng-release-manager-001</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">name</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">Release Manager Agent</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">department</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">Engineering</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">business_owner</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">vp-engineering@example.com</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">technical_owner</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">platform-team@example.com</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">runtime</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">langgraph</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">status</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">active</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">risk_tier</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">high</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">repositories</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">org/api-service</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">org/deployment-config</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">allowed_tools</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">github.create_pr</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">github.read_file</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">ci.read_build</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">slack.post_message</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">denied_tools</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">cloud.delete_resource</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">github.push_main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">budget</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  monthly_usd</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">500</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  task_usd</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">20</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  max_tokens_per_run</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">250000</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">approval_policy</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  require_human_for</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">production_deploy</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">protected_branch_write</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">secrets_access</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">reporting</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  channel</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#agent-daily-reports"</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  cadence</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">daily</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">memory_policy</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  retention_days</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">30</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  pii_allowed</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  write_requires_policy_check</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span></span></code></pre>
+<p>The registry should track these lifecycle states: Proposed, Approved, Provisioned, Active, Idle, Degraded, Stuck, Repairing, Quarantined, and Retired. Without a registry, companies lose track of what they’ve created, and if you don’t know which agents exist, you can’t govern them.</p>
+<h3 id="2-agent-onboarding-flow">2. Agent onboarding flow</h3>
+<p>Agent creation should become a governed process. A good onboarding flow takes someone from “I want an agent that does X” to a complete operational package:</p>
+<ul>
+<li>Agent manifest</li>
+<li>Instruction file</li>
+<li>Policy file</li>
+<li>Budget file</li>
+<li>Observability configuration</li>
+<li>Reporting channel</li>
+<li>Owner assignment</li>
+<li>Runtime configuration</li>
+<li>Access scope</li>
+<li>Evaluation criteria</li>
+</ul>
+<p>The flow should generate compatible packages for the runtimes that engineering teams already use: Claude Code, CrewAI, LangGraph, the OpenAI Agents SDK, and internal frameworks. The control plane wins by integrating with reality, not by pretending every company will standardize on one agent stack.</p>
+<h3 id="3-budget-engine">3. Budget engine</h3>
+<p>Agents can spend money invisibly. They can call expensive models, retry too often, use too much context, or keep working after the task has stopped making progress. The budget engine needs enforcement at several levels: per task, run, and agent; per team and department; and per model, tool, and workflow. It should support:</p>
+<ul>
+<li>Hard caps</li>
+<li>Soft alerts</li>
+<li>Burn-rate detection</li>
+<li>Model fallback</li>
+<li>Cost anomaly detection</li>
+<li>Stop-after-no-progress thresholds</li>
+<li>Budget breakers</li>
+</ul>
+<p>LiteLLM and Portkey already solve parts of this problem at the gateway layer. The control plane should sit above the gateway and connect spend to ownership, outcomes, risk, and lifecycle state.</p>
+<p>The question isn’t only “How much did we spend?” The better question is “What did we spend, who authorized it, what business outcome did it produce, and should the agent keep running?”</p>
+<h3 id="4-policy-engine">4. Policy engine</h3>
+<p>The policy engine is where companies draw hard boundaries. It should support checks before and after sensitive actions:</p>
+<ul>
+<li>Before a model call, before a tool call, and after a tool call</li>
+<li>Before a repository write, before a pull request, and before shell execution</li>
+<li>Before secrets access, before a memory write, and before a deployment</li>
+</ul>
+<p>Example policies:</p>
+<ul>
+<li>An agent can read from a repository but can’t push to protected branches.</li>
+<li>An agent can open pull requests but can’t merge them.</li>
+<li>An agent can run tests but can’t deploy.</li>
+<li>An agent can access staging but not production.</li>
+<li>An agent can call Jira but not customer billing APIs.</li>
+<li>An agent can read secrets only through short-lived, brokered credentials.</li>
+<li>An agent must request approval before modifying Terraform, Kubernetes manifests, authentication code, payment code, or CI/CD pipelines.</li>
+</ul>
+<p>The model shouldn’t be the final authority on dangerous actions. Policy as code should be.</p>
+<h3 id="5-reliability-layer">5. Reliability layer</h3>
+<p>A reliable agent makes bounded, useful, policy-compliant progress. The reliability layer should support:</p>
+<ul>
+<li>Stuck-loop detection</li>
+<li>Quarantine mode</li>
+<li>Rollback for repository changes</li>
+<li>Retries with a smaller blast radius</li>
+<li>Human escalation</li>
+<li>Circuit breakers and budget breakers</li>
+<li>Context rebuilds and memory pruning</li>
+<li>Model fallback and task reassignment</li>
+</ul>
+<p>Examples in practice:</p>
+<ul>
+<li>If an agent edits the same file five times without passing tests, the system detects the lack of progress.</li>
+<li>If an agent repeatedly calls a tool that fails, the system stops the run or escalates.</li>
+<li>If an agent tries to modify a high-risk path, the system triggers an approval.</li>
+<li>If an agent starts spending abnormally, the system throttles or pauses it.</li>
+</ul>
+<p>This is where agent operations starts to look less like prompt management and more like production engineering.</p>
+<h3 id="6-observability-and-evaluation-layer">6. Observability and evaluation layer</h3>
+<p>Agent observability needs a richer event model than traditional logs. A useful structure:</p>
+<pre class="astro-code astro-code-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Agent</span></span>
+<span class="line"><span>-> Task</span></span>
+<span class="line"><span>-> Run</span></span>
+<span class="line"><span>-> Step</span></span>
+<span class="line"><span>-> ModelCall</span></span>
+<span class="line"><span>-> ToolCall</span></span>
+<span class="line"><span>-> MemoryRead</span></span>
+<span class="line"><span>-> MemoryWrite</span></span>
+<span class="line"><span>-> PolicyCheck</span></span>
+<span class="line"><span>-> RepoDiff</span></span>
+<span class="line"><span>-> ApprovalRequest</span></span>
+<span class="line"><span>-> EvalResult</span></span>
+<span class="line"><span>-> HumanEscalation</span></span></code></pre>
+<p>This gives engineering leaders a complete chain of custody. You can see which agent received a task, which run handled it, which steps it took, which model calls and tools it used, which files changed, which policies were checked, and where humans intervened. Without it, debugging becomes guesswork, security review stays incomplete, cost attribution becomes political, and incident response becomes slow.</p>
+<h3 id="7-reporting-and-notification-layer">7. Reporting and notification layer</h3>
+<p>The most valuable interface might not be another dashboard. It might be a daily report pushed into the company’s operating rhythm through Slack, Teams, email, GitHub, Jira, or Linear. A daily report might look like this:</p>
+<pre class="astro-code astro-code-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Agent: Release Manager Agent</span></span>
+<span class="line"><span>Status: Active</span></span>
+<span class="line"><span>Owner: Platform Engineering</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Work completed:</span></span>
+<span class="line"><span>- Opened PR #4382 for release notes update</span></span>
+<span class="line"><span>- Validated staging deployment</span></span>
+<span class="line"><span>- Flagged failed smoke test in payments-service</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Needs review:</span></span>
+<span class="line"><span>- Approval required for production deploy</span></span>
+<span class="line"><span>- Risk: changed deployment manifest</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Usage:</span></span>
+<span class="line"><span>- Tokens: 183,204</span></span>
+<span class="line"><span>- Cost: $12.84</span></span>
+<span class="line"><span>- Model mix: 76% medium model, 24% high-capability model</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Reliability:</span></span>
+<span class="line"><span>- Runs: 7 | Successful: 5 | Failed: 1 | Stuck/retried: 1</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Policy:</span></span>
+<span class="line"><span>- 1 blocked action: attempted protected branch write</span></span></code></pre>
+<p>Notifications should cover daily agent reports, budget warnings, policy violations, approval requests, stuck-loop alerts, quarantine notifications, high-risk repository changes, failed evaluations, incidents created, and retired agents.</p>
+<p>The control room should answer which agents are working, which are wasting money, which are risky, which produced value this week, and which to stop. For most executives and engineering leaders, that view is more valuable than a raw trace viewer.</p>
+<h3 id="8-orchestration-and-remediation-layer">8. Orchestration and remediation layer</h3>
+<p>The orchestration engine shouldn’t try to replace every agent runtime. It should coordinate lifecycle and remediation across runtimes. It should be able to:</p>
+<ul>
+<li>Start, pause, or stop an agent</li>
+<li>Quarantine an agent</li>
+<li>Reassign a task</li>
+<li>Retry with a modified policy, a smaller context, or a different model</li>
+<li>Request human approval</li>
+<li>Roll back a worktree</li>
+<li>Open an incident</li>
+<li>Generate a postmortem</li>
+<li>Retire an agent</li>
+</ul>
+<p>The control plane doesn’t need to own every step of execution. It needs to own the operational contract around execution.</p>
+<h3 id="9-gateway-and-enforcement-layer">9. Gateway and enforcement layer</h3>
+<p>The gateway layer mediates model, tool, MCP, and repository operations. It should support:</p>
+<ul>
+<li>A model gateway with routing and fallback</li>
+<li>A tool gateway with allowlists, denylists, and call inspection</li>
+<li>An MCP proxy</li>
+<li>A secrets broker</li>
+<li>A GitHub and repository action proxy</li>
+<li>Pre-tool and post-tool hooks</li>
+<li>Approval gates</li>
+<li>Rate limits, retries, and circuit breakers</li>
+<li>Request signing and audit logging</li>
+<li>Per-agent credentials and per-task temporary credentials</li>
+</ul>
+<p>This is where policy becomes enforceable. It isn’t enough to write rules in a document. The system must sit in the path of action.</p>
+<h3 id="10-secrets-and-identity-layer">10. Secrets and identity layer</h3>
+<p>Each agent needs a real identity. That means not a shared API key, not one giant service account, and not a personal token copied into a configuration file. A mature design supports:</p>
+<ul>
+<li>Agent identity with a human sponsor</li>
+<li>Service account mapping</li>
+<li>Short-lived credentials and just-in-time access</li>
+<li>Least privilege</li>
+<li>Secret rotation and credential revocation</li>
+<li>Policy-scoped tokens</li>
+<li>Audit linkage between the human owner and the agent’s actions</li>
+</ul>
+<p>This matters most when agents touch source code, infrastructure, deployments, payment systems, customer data, and production environments. If an agent takes an action, the organization should know which agent acted, under whose authority, with which credentials, against which policy, and with what result.</p>
+<h3 id="11-github-and-local-repository-integration">11. GitHub and local repository integration</h3>
+<p>A credible agent control plane for engineering teams integrates deeply with GitHub and local repositories. Minimum capabilities:</p>
+<ul>
+<li>Agent-created branch tracking</li>
+<li>Agent-authored commit metadata</li>
+<li>Pull request attribution</li>
+<li>Risky file detection</li>
+<li>CODEOWNERS mapping</li>
+<li>Branch protection awareness</li>
+<li>CI status awareness</li>
+<li>Diff summaries</li>
+<li>Dependency change detection</li>
+<li>Secret scanning integration</li>
+<li>Policies for security-sensitive paths</li>
+<li>Rollback helpers</li>
+<li>Pull request review assignment</li>
+<li><code>AGENTS.md</code> and <code>CLAUDE.md</code> policy checks</li>
+</ul>
+<p>This is where the product becomes concrete. It isn’t “AI workforce management” in the abstract. It’s a system that tells an engineering leader which agent opened a pull request, which files it changed, which checks it triggered, how much it spent, which policy it violated, and which approval it now needs. That’s useful, and that’s what customers pay for.</p>
+<h3 id="12-reference-architecture">12. Reference architecture</h3>
+<p>A practical agent control plane is runtime agnostic but engineering native. It integrates through SDK wrappers, gateway hooks, OpenTelemetry spans, GitHub Apps, MCP proxies, CLI sidecars, CI/CD checks, policy as code, Slack and Teams bots, secrets manager integrations, and agent package manifests.</p>
+<pre class="astro-code astro-code-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>+--------------------------------------------------+</span></span>
+<span class="line"><span>|               Agent Control Plane                |</span></span>
+<span class="line"><span>|  Registry | Policy | Budget | Lifecycle | Reports|</span></span>
+<span class="line"><span>+------------------------+-------------------------+</span></span>
+<span class="line"><span>                         |</span></span>
+<span class="line"><span>     +-------------------+-------------------+</span></span>
+<span class="line"><span>     |                   |                   |</span></span>
+<span class="line"><span>+----v--------+   +------v--------+   +------v--------+</span></span>
+<span class="line"><span>| Gateway     |   | Observability |   | Governance    |</span></span>
+<span class="line"><span>| Model routes|   | OTLP collector|   | PDP and PEP   |</span></span>
+<span class="line"><span>| Tool proxy  |   | Trace store   |   | Audit logs    |</span></span>
+<span class="line"><span>| MCP proxy   |   | Metrics store |   | Approvals     |</span></span>
+<span class="line"><span>| Rate limits |   | Eval engine   |   | Risk scoring  |</span></span>
+<span class="line"><span>+----+--------+   +------+--------+   +------+--------+</span></span>
+<span class="line"><span>     |                   |                   |</span></span>
+<span class="line"><span>     +-------------------+-------------------+</span></span>
+<span class="line"><span>                         |</span></span>
+<span class="line"><span>+------------------------v-------------------------+</span></span>
+<span class="line"><span>|                    Data plane                    |</span></span>
+<span class="line"><span>|  Claude Code | CrewAI | LangGraph | OpenAI SDK   |</span></span>
+<span class="line"><span>|  MCP servers | GitHub | CI/CD | Cloud APIs       |</span></span>
+<span class="line"><span>|  Memory stores | Local repos | Ticketing         |</span></span>
+<span class="line"><span>+--------------------------------------------------+</span></span></code></pre>
+<p>The winning control plane will manage heterogeneous agent fleets, because that’s how enterprises adopt new technology.</p>
+<h2 id="the-market-is-already-validating-the-category">The market is already validating the category</h2>
+<p>This is no longer purely speculative. Major platforms are moving in this direction:</p>
+<ul>
+<li><strong>Microsoft Agent 365</strong> is positioned as a control plane for AI agents.</li>
+<li><strong>Microsoft Agent Governance Toolkit</strong> focuses on runtime governance, deterministic policy enforcement, zero-trust identity, and execution sandboxing.</li>
+<li><strong>ServiceNow AI Control Tower</strong> focuses on discovering agents, governing risk, enforcing compliance, monitoring runtime performance, and measuring value.</li>
+<li><strong>IBM watsonx Orchestrate Agentic Control Plane</strong> positions itself as a central operational layer to observe, govern, optimize, and control cost across agents, regardless of where they were built.</li>
+<li><strong>AWS Bedrock AgentCore</strong> addresses runtime, memory, gateway, identity, built-in tools, and observability.</li>
+<li><strong>Google</strong> has been moving Vertex AI Agent Builder toward a broader Gemini Enterprise Agent Platform.</li>
+</ul>
+<p>The supporting ecosystem is maturing too:</p>
+<ul>
+<li><strong>Observability and evaluations:</strong> AgentOps, LangSmith, Langfuse, Arize Phoenix, Braintrust, and Galileo.</li>
+<li><strong>Gateways:</strong> Helicone, Portkey, and LiteLLM.</li>
+<li><strong>Frameworks:</strong> CrewAI, LangGraph, AutoGen, Dify, and the OpenAI Agents SDK.</li>
+</ul>
+<p>The category is forming and the bar is rising, but that doesn’t eliminate the startup opportunity. It sharpens it. The incumbents are ecosystem-bound: Microsoft will govern Microsoft environments well, AWS will govern AWS environments well, and ServiceNow will govern IT service management workflows well. But many platform teams run Claude Code across private repositories, use multiple agent frameworks, connect to internal MCP servers, touch CI/CD systems, and work inside complex engineering workflows. That’s the gap.</p>
+<h2 id="the-wedge-engineering-first-agent-control">The wedge: engineering-first agent control</h2>
+<p>The mistake would be going horizontal too early. “AI workforce management for every department” sounds large but is too vague. The sharper wedge is engineering-native agent control for the agents already operating inside software teams:</p>
+<ul>
+<li>Coding agents</li>
+<li>Repository agents</li>
+<li>CI agents</li>
+<li>QA agents</li>
+<li>Security review agents</li>
+<li>Release agents</li>
+<li>Infrastructure agents</li>
+</ul>
+<p>Engineering leaders feel this pain early because these agents operate close to systems where mistakes matter most: source code, cloud APIs, secrets, CI/CD pipelines, pull requests, Terraform, Kubernetes, shell environments, protected branches, and production deployments. When an agent gets something wrong here, the failure isn’t theoretical. It can affect builds, infrastructure, security posture, release quality, and production stability.</p>
+<p>The minimum viable product is unglamorous in exactly the right way:</p>
+<ul>
+<li>Agent registry</li>
+<li>Create-agent wizard</li>
+<li>GitHub and local repository integration</li>
+<li>Wrappers for Claude Code, CrewAI, LangGraph, and the OpenAI Agents SDK</li>
+<li>Token and cost dashboard</li>
+<li>Agent health dashboard</li>
+<li>Daily Slack or Teams report</li>
+<li>Policy file generator</li>
+<li>Basic evaluations</li>
+<li>Stuck-loop detection</li>
+<li>Audit log</li>
+<li>Quarantine button</li>
+</ul>
+<p>The product should answer five questions better than anyone else: Which agents exist? Who owns them? What can they access? What did they do? What did they cost? If a product can answer those questions reliably across 50 agents, three runtimes, and several engineering teams, engineering leaders will pay for it.</p>
+<h2 id="the-hard-part-isnt-making-an-agent-act-once">The hard part isn’t making an agent act once</h2>
+<p>The agent era won’t be won by the company with the best demo. It will be won by the companies that can operate agents safely, measurably, and repeatedly at scale. The hard part isn’t making an agent act. The hard part is knowing:</p>
+<ul>
+<li>What it is</li>
+<li>Who owns it</li>
+<li>What it can touch</li>
+<li>What it costs</li>
+<li>What it changed</li>
+<li>Whether it succeeded</li>
+<li>Whether it’s safe</li>
+<li>When to stop it</li>
+</ul>
+<p>That’s the control plane problem. A few agents feel like experimentation. Hundreds of agents become infrastructure, and every serious infrastructure category eventually needs a control plane. It’s the kind of problem enterprises end up paying for, even when early adopters insist they can manage it informally. It’s coming faster than most engineering organizations are prepared for.</p></div> <p class="muted" style="margin-top: 32px; max-width: 740px;">
+This is a copy of my LinkedIn article. <a href="https://www.linkedin.com/pulse/next-ai-infrastructure-agent-governance-chatbots-who-yaragani-lbu2c/" rel="noopener" target="_blank">Read the original on LinkedIn</a> to comment or share.
+</p> <aside class="related card" aria-labelledby="related-articles-agent-control-plane-governance" data-astro-cid-xmiqtmid><h3 id="related-articles-agent-control-plane-governance" data-astro-cid-xmiqtmid>Related content</h3><ul class="plain" data-astro-cid-xmiqtmid><li data-astro-cid-xmiqtmid><span class="related-type" data-astro-cid-xmiqtmid>Post</span><a href="/work_profile/articles/claude-md-ai-native-repository" data-astro-cid-xmiqtmid>AI-native repositories: CLAUDE.md, agents, skills, and prompts</a></li><li data-astro-cid-xmiqtmid><span class="related-type" data-astro-cid-xmiqtmid>Post</span><a href="/work_profile/articles/ai-billing-seats-to-tokens-post" data-astro-cid-xmiqtmid>How AI billing works: from budgeting for software to budgeting for conversations</a></li><li data-astro-cid-xmiqtmid><span class="related-type" data-astro-cid-xmiqtmid>Post</span><a href="/work_profile/articles/ai-agent-management-governance-post" data-astro-cid-xmiqtmid>Most companies aren&#39;t ready for what&#39;s coming in AI agents</a></li></ul></aside> </div> </article>  </main> <footer class="site-footer"> <div class="container footer-grid"> <div class="footer-brand"> <strong>GopiChand Yaragani</strong> <p class="muted">Senior technical writer focused on documentation strategy, docs-as-code, API documentation, and AI-assisted workflows.</p> <p><a href="mailto:gopichand.yaragani7@gmail.com">gopichand.yaragani7@gmail.com</a></p> </div> <nav aria-label="Explore"> <h4>Explore</h4> <ul class="plain"> <li><a href="/work_profile/about">About</a></li> <li><a href="/work_profile/expertise">Expertise</a></li> <li><a href="/work_profile/experience">Experience</a></li> <li><a href="mailto:gopichand.yaragani7@gmail.com?subject=Resume%20request">Request resume</a></li> </ul> </nav> <nav aria-label="Work"> <h4>Work</h4> <ul class="plain"> <li><a href="/work_profile/projects">Projects</a></li> <li><a href="/work_profile/solved">Issues solved</a></li> <li><a href="/work_profile/prompts">Prompts</a></li> <li><a href="/work_profile/articles">Articles</a></li> <li><a href="/work_profile/blog">Blogs</a></li> </ul> </nav> <nav aria-label="Connect"> <h4>Connect</h4> <ul class="plain"> <li><a href="/work_profile/contact">Contact</a></li> <li><a href="/work_profile/contact#callback">Request a callback</a></li> <li><a href="https://www.linkedin.com/in/gopichand-yaragani" rel="me noopener" target="_blank">LinkedIn</a></li> <li><a href="/work_profile/rss.xml">RSS</a></li> </ul> </nav> </div> <div class="container footer-bottom"> <span>&copy; 2026 GopiChand Yaragani. Bengaluru, Karnataka, India.</span> </div> </footer>  <!-- Owner-only: unlocks a switch that changes the public "Open to work" label. --><dialog id="owner-gate" class="gate" aria-labelledby="owner-title"> <form id="owner-form" method="dialog" novalidate> <h2 id="owner-title">Owner sign-in</h2> <p class="muted" id="owner-desc">Enter your owner passcode to change your job-search status.</p> <div class="gfield"> <label for="owner-pass" id="owner-pass-label">Passcode</label> <input id="owner-pass" type="password" autocomplete="current-password" maxlength="200"> </div> <div class="btn-row" style="margin-top: 8px;"> <button class="btn" type="submit" id="owner-submit">Unlock</button> <button class="btn secondary" type="button" id="owner-cancel">Cancel</button> </div> <p id="owner-status" class="gstatus" role="status" aria-live="polite"></p> </form> </dialog> <div id="owner-toast" class="owner-toast" role="status" aria-live="polite" hidden></div>  <script type="module" src="/work_profile/_astro/OwnerControls.astro_astro_type_script_index_0_lang.DRfZ2ziN.js"></script> <script type="module">const l=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if("IntersectionObserver"in window&&!l){const a=document.querySelectorAll(".section h2, .section .lead, .section .card, .section .timeline > li, .section .post-list > li, .tech-strip"),s=new IntersectionObserver(t=>t.forEach(e=>{e.isIntersecting&&(e.target.classList.add("in"),s.unobserve(e.target))}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});a.forEach((t,e)=>{t.classList.add("reveal"),t.style.setProperty("--d",`${e%4*70}ms`),s.observe(t)});const d=document.querySelectorAll(".stat .num"),n=new IntersectionObserver(t=>{t.forEach(e=>{if(!e.isIntersecting)return;n.unobserve(e.target);const o=e.target,r=(o.textContent??"").match(/^(\d+)(.*)$/);if(!r)return;const m=Number(r[1]),u=performance.now(),c=h=>{const i=Math.min(1,(h-u)/1200);o.textContent=`${Math.round(m*(1-Math.pow(1-i,3)))}${r[2]}`,i<1&&requestAnimationFrame(c)};requestAnimationFrame(c)})},{threshold:.6});d.forEach(t=>n.observe(t))}</script> </body> </html>

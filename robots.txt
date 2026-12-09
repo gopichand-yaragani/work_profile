@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gopichand-yaragani.github.io/work_profile/sitemap-index.xml
